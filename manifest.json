@@ -17,7 +17,8 @@
             "paper": "paperboat.json"
         },
         "GC": {
-            "dusk": "dusk.json"
+            "dusk": "dusk.json",
+            "nook": "nook.json"
         }
     }
 }
