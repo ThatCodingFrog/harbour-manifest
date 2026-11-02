@@ -1,6 +1,6 @@
 {
   "baseURL": "https://raw.githubusercontent.com/ThatCodingFrog/harbour-manifest/refs/heads/main/ports/",
-  "generated_at": "2026-10-30T16:50:19.116Z",
+  "generated_at": "2026-11-02T21:58:08.390Z",
   "ports": {
     "GB": {
       "ladx": {
@@ -233,6 +233,29 @@
           "macos_arm64": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-macos-arm64.zip"
         },
         "version": "v2.0.3"
+      },
+      "nook": {
+        "name": "Nookery",
+        "author": "flyngmt",
+        "platform": "Gamecube",
+        "repo": "flyngmt/Nookery",
+        "provider": "github",
+        "desc": "PC port of Animal Crossing for Gamecube",
+        "thumbnail": "UnknownTitle.png",
+        "supportedOn": [
+          "Windows",
+          "Linux",
+          "macOS",
+          "iOS",
+          "Android"
+        ],
+        "downloadUrl": {
+          "windows": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-windows-x86_64.zip",
+          "linux": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-linux-x86_64.AppImage",
+          "macos_x64": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-macos-x86_64.zip",
+          "macos_arm64": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-macos-arm64.zip"
+        },
+        "version": "v1.0.0"
       }
     }
   }
