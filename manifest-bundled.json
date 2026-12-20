@@ -1,6 +1,6 @@
 {
   "baseURL": "https://raw.githubusercontent.com/ThatCodingFrog/harbour-manifest/refs/heads/main/ports/",
-  "generated_at": "2026-12-18T16:09:09.599Z",
+  "generated_at": "2026-12-20T21:50:52.415Z",
   "ports": {
     "GB": {
       "ladx": {
@@ -61,12 +61,12 @@
           "macOS"
         ],
         "downloadUrl": {
-          "windows": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie-Win64.zip",
-          "linux": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie.appimage",
-          "macos_x64": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie-Mac.zip",
-          "macos_arm64": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie-Mac.zip"
+          "windows": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta-Win64.zip",
+          "linux": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta.appimage",
+          "macos_x64": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta-Mac.zip",
+          "macos_arm64": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta-Mac.zip"
         },
-        "version": "9.3.2"
+        "version": "9.3.3"
       },
       "2ship": {
         "name": "2Ship2Harkinian",
