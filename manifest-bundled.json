@@ -1,6 +1,6 @@
 {
   "baseURL": "https://raw.githubusercontent.com/ThatCodingFrog/harbour-manifest/refs/heads/main/ports/",
-  "generated_at": "2026-12-22T17:21:47.201Z",
+  "generated_at": "2027-01-01T19:04:44.106Z",
   "ports": {
     "GB": {
       "ladx": {
@@ -203,12 +203,12 @@
           "macOS"
         ],
         "downloadUrl": {
-          "windows": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.3/Paperboat-Mulberry-Delta-Win64.zip",
-          "linux": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.3/Paperboat-Mulberry-Delta-Linux.zip",
-          "macos_x64": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.3/Paperboat-Mulberry-Delta-Mac.zip",
-          "macos_arm64": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.3/Paperboat-Mulberry-Delta-Mac.zip"
+          "windows": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Win64.zip",
+          "linux": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Linux.zip",
+          "macos_x64": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Mac.zip",
+          "macos_arm64": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Mac.zip"
         },
-        "version": "1.0.3"
+        "version": "1.0.4"
       }
     },
     "GC": {
